@@ -138,3 +138,17 @@ The project was tested with 5-minute regional market data across NSW, Queensland
 ## Author
 
 Kalyan Badavath
+
+## Dashboard Preview
+
+### Market Overview
+![Market Overview](screenshots/market-overview.png)
+
+### Regional Comparison
+![Regional Comparison](screenshots/regional-comparison.png)
+
+### High-Price Intervals
+![High-Price Intervals](screenshots/high-price-intervals.png)
+
+### Price Distribution and Regional Statistics
+![Price Distribution](screenshots/price-distribution.png)
